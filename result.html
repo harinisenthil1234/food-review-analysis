@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            text-align: center;
+            padding: 50px;
+        }
+        .box {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            display: inline-block;
+            padding: 30px;
+            margin-top: 50px;
+        }
+        .review {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        .sentiment {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+        a:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h2>🍴 Food Review Sentiment Result 🍴</h2>
+    <div class="box">
+        <p class="review">"<b>{{ review }}</b>"</p>
+        <p class="sentiment">Sentiment: {{ sentiment }}</p>
+        <a href="/">Analyze Another Review</a>
+    </div>
+</body>
+</html>
